@@ -1,0 +1,327 @@
+{
+  "totalFrames": 826,
+  "fps": 30,
+  "durationSeconds": 27.533,
+  "width": 2560,
+  "height": 1440,
+  "framePattern": "scrolly_frames_webp/frame_%04d.webp",
+  "chapters": {
+    "pad": {
+      "startFrame": 1,
+      "endFrame": 129,
+      "frameCount": 129,
+      "startProgress": 0.0,
+      "endProgress": 0.15515
+    },
+    "ignition": {
+      "startFrame": 130,
+      "endFrame": 243,
+      "frameCount": 114,
+      "startProgress": 0.15636,
+      "endProgress": 0.29333
+    },
+    "ascent": {
+      "startFrame": 244,
+      "endFrame": 347,
+      "frameCount": 104,
+      "startProgress": 0.29455,
+      "endProgress": 0.41939
+    },
+    "separation": {
+      "startFrame": 348,
+      "endFrame": 708,
+      "frameCount": 361,
+      "startProgress": 0.42061,
+      "endProgress": 0.85697
+    },
+    "catch": {
+      "startFrame": 709,
+      "endFrame": 826,
+      "frameCount": 118,
+      "startProgress": 0.85818,
+      "endProgress": 1.0
+    }
+  },
+  "segments": [
+    {
+      "id": "pad_01_swoop",
+      "chapter": "pad",
+      "folder": "pad-ii",
+      "sourceFrameCount": 21,
+      "startFrame": 1,
+      "endFrame": 21
+    },
+    {
+      "id": "pad_02_hero",
+      "chapter": "pad",
+      "folder": "pad-ii",
+      "sourceFrameCount": 15,
+      "startFrame": 34,
+      "endFrame": 48
+    },
+    {
+      "id": "pad_03_crane",
+      "chapter": "pad",
+      "folder": "pad-iv",
+      "sourceFrameCount": 31,
+      "startFrame": 55,
+      "endFrame": 85
+    },
+    {
+      "id": "pad_04_closeup",
+      "chapter": "pad",
+      "folder": "pad-iii",
+      "sourceFrameCount": 20,
+      "startFrame": 98,
+      "endFrame": 117
+    },
+    {
+      "id": "ign_01_nozzles_pre",
+      "chapter": "ignition",
+      "folder": "ignition-ii",
+      "sourceFrameCount": 7,
+      "startFrame": 130,
+      "endFrame": 136
+    },
+    {
+      "id": "ign_02_nozzles_fire",
+      "chapter": "ignition",
+      "folder": "ignition-ii",
+      "sourceFrameCount": 16,
+      "startFrame": 147,
+      "endFrame": 162
+    },
+    {
+      "id": "ign_03_olm_fireball",
+      "chapter": "ignition",
+      "folder": "ignition-ii",
+      "sourceFrameCount": 27,
+      "startFrame": 175,
+      "endFrame": 201
+    },
+    {
+      "id": "ign_04_smoke_bridge",
+      "chapter": "ignition",
+      "folder": "ignition-iii",
+      "sourceFrameCount": 18,
+      "startFrame": 214,
+      "endFrame": 231
+    },
+    {
+      "id": "asc_01_liftoff_a",
+      "chapter": "ascent",
+      "folder": "ascend-i",
+      "sourceFrameCount": 15,
+      "startFrame": 244,
+      "endFrame": 258
+    },
+    {
+      "id": "asc_02_liftoff_b",
+      "chapter": "ascent",
+      "folder": "ascend-i",
+      "sourceFrameCount": 19,
+      "startFrame": 265,
+      "endFrame": 283
+    },
+    {
+      "id": "asc_03_pitchover",
+      "chapter": "ascent",
+      "folder": "ascend-i",
+      "sourceFrameCount": 44,
+      "startFrame": 296,
+      "endFrame": 339
+    },
+    {
+      "id": "sep_01_hotstage",
+      "chapter": "separation",
+      "folder": "seperation-i",
+      "sourceFrameCount": 81,
+      "startFrame": 348,
+      "endFrame": 428
+    },
+    {
+      "id": "sep_02_booster_flip",
+      "chapter": "separation",
+      "folder": "seperation-i",
+      "sourceFrameCount": 34,
+      "startFrame": 441,
+      "endFrame": 474
+    },
+    {
+      "id": "sep_03_reentry",
+      "chapter": "separation",
+      "folder": "separated-i",
+      "sourceFrameCount": 120,
+      "startFrame": 483,
+      "endFrame": 602
+    },
+    {
+      "id": "sep_04_aligning",
+      "chapter": "separation",
+      "folder": "separated-aligning",
+      "sourceFrameCount": 82,
+      "startFrame": 615,
+      "endFrame": 696
+    },
+    {
+      "id": "catch_01_hover",
+      "chapter": "catch",
+      "folder": "catching",
+      "sourceFrameCount": 118,
+      "startFrame": 709,
+      "endFrame": 826
+    }
+  ],
+  "seams": [
+    {
+      "label": "pad-ii/22 -> pad-ii/26",
+      "type": "cross_dissolve",
+      "seamStartFrame": 21,
+      "bridgeFrames": [
+        22,
+        33
+      ],
+      "seamEndFrame": 34
+    },
+    {
+      "label": "pad-ii/40 -> pad-iv/02",
+      "type": "minterpolate",
+      "seamStartFrame": 48,
+      "bridgeFrames": [
+        49,
+        54
+      ],
+      "seamEndFrame": 55
+    },
+    {
+      "label": "pad-iv/32 -> pad-iii/01",
+      "type": "cross_dissolve",
+      "seamStartFrame": 85,
+      "bridgeFrames": [
+        86,
+        97
+      ],
+      "seamEndFrame": 98
+    },
+    {
+      "label": "pad-iii/20 -> ignition-ii/01",
+      "type": "cross_dissolve",
+      "seamStartFrame": 117,
+      "bridgeFrames": [
+        118,
+        129
+      ],
+      "seamEndFrame": 130
+    },
+    {
+      "label": "ignition-ii/07 -> ignition-ii/08",
+      "type": "minterpolate",
+      "seamStartFrame": 136,
+      "bridgeFrames": [
+        137,
+        146
+      ],
+      "seamEndFrame": 147
+    },
+    {
+      "label": "ignition-ii/23 -> ignition-ii/24",
+      "type": "motion_blend",
+      "seamStartFrame": 162,
+      "bridgeFrames": [
+        163,
+        174
+      ],
+      "seamEndFrame": 175
+    },
+    {
+      "label": "ignition-ii/50 -> ignition-iii/094",
+      "type": "motion_blend",
+      "seamStartFrame": 201,
+      "bridgeFrames": [
+        202,
+        213
+      ],
+      "seamEndFrame": 214
+    },
+    {
+      "label": "ignition-iii/111 -> ascend-i/001",
+      "type": "motion_blend",
+      "seamStartFrame": 231,
+      "bridgeFrames": [
+        232,
+        243
+      ],
+      "seamEndFrame": 244
+    },
+    {
+      "label": "ascend-i/015 -> ascend-i/023",
+      "type": "minterpolate",
+      "seamStartFrame": 258,
+      "bridgeFrames": [
+        259,
+        264
+      ],
+      "seamEndFrame": 265
+    },
+    {
+      "label": "ascend-i/041 -> ascend-i/053",
+      "type": "cross_dissolve",
+      "seamStartFrame": 283,
+      "bridgeFrames": [
+        284,
+        295
+      ],
+      "seamEndFrame": 296
+    },
+    {
+      "label": "ascend-i/096 -> seperation-i/001",
+      "type": "minterpolate",
+      "seamStartFrame": 339,
+      "bridgeFrames": [
+        340,
+        347
+      ],
+      "seamEndFrame": 348
+    },
+    {
+      "label": "seperation-i/081 -> seperation-i/087",
+      "type": "motion_blend",
+      "seamStartFrame": 428,
+      "bridgeFrames": [
+        429,
+        440
+      ],
+      "seamEndFrame": 441
+    },
+    {
+      "label": "seperation-i/120 -> separated-i/001",
+      "type": "minterpolate",
+      "seamStartFrame": 474,
+      "bridgeFrames": [
+        475,
+        482
+      ],
+      "seamEndFrame": 483
+    },
+    {
+      "label": "separated-i/120 -> separated-aligning/059",
+      "type": "cross_dissolve",
+      "seamStartFrame": 602,
+      "bridgeFrames": [
+        603,
+        614
+      ],
+      "seamEndFrame": 615
+    },
+    {
+      "label": "separated-aligning/140 -> catching/004",
+      "type": "motion_blend",
+      "seamStartFrame": 696,
+      "bridgeFrames": [
+        697,
+        708
+      ],
+      "seamEndFrame": 709
+    }
+  ]
+}

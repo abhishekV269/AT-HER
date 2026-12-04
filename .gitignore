@@ -1,0 +1,42 @@
+# 14 untouched raw source PNG folders
+/pad-i/
+/pad-ii/
+/pad-iii/
+/pad-iv/
+/ignition-i/
+/ignition-ii/
+/ignition-iii/
+/ignition-iv/
+/ascend-i/
+/ascend-ii/
+/seperation-i/
+/separated-i/
+/separated-aligning/
+/catching/
+
+# Environments, portable tools, builds & caches
+/.venv/
+/_tools/
+/web/node_modules/
+/web/dist/
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+
+# Intermediate pipeline caches, benchmarks & verification sheets
+/_output/work/
+/_output/work_sr/
+/_output/contact_sheets/
+/_output/bench*/
+/_output/bench_*.png
+/_output/final/*.jpg
+
+# Large rendered media exports & synced WebP frame sequences
+*.mp4
+/_output/final/scrolly_frames_webp/
+/web/public/sequence/scrolly_frames_webp/

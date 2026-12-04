@@ -1,0 +1,281 @@
+:root {
+  --atmo-bg-top: #060a12;
+  --atmo-bg-bottom: #101a28;
+  --atmo-glow-color: #5cc8ff;
+  --atmo-glow-alpha: 0.24;
+  --atmo-accent: #7ec8e3;
+
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --cinema-shadow: 0 1px 3px rgba(0, 0, 0, 0.94), 0 4px 20px rgba(0, 0, 0, 0.78), 0 0 8px rgba(0, 0, 0, 0.62);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--atmo-bg-top);
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+#app-shell {
+  position: relative;
+}
+
+/* Full-screen 100vw x 100vh edge-to-edge rocket footage */
+#canvas-stage {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+  overflow: hidden;
+  background: linear-gradient(155deg, var(--atmo-bg-top) 0%, var(--atmo-bg-bottom) 100%);
+}
+
+#scrub-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* Ultra-wide, edge-less left feather scrim (zero card edges or borders) */
+.left-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    rgba(0, 0, 0, 0.42) 0%,
+    rgba(0, 0, 0, 0.22) 24%,
+    rgba(0, 0, 0, 0.06) 44%,
+    transparent 62%
+  );
+}
+
+/* Subtle phase-graded ambient atmosphere edge tint */
+.atmo-edge-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    circle at 14% 72%,
+    color-mix(in srgb, var(--atmo-glow-color) 20%, transparent) 0%,
+    transparent 48%
+  );
+  opacity: calc(0.35 + var(--atmo-glow-alpha) * 0.65);
+}
+
+/* Pure floating cinema subtitle HUD: zero background fill, zero border, zero blur box */
+#telemetry-pane {
+  position: fixed;
+  left: clamp(24px, 3.6vw, 56px);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  width: min(390px, calc(100vw - 48px));
+  overflow: visible;
+  display: flex;
+  flex-direction: column;
+  gap: 1.05rem;
+  pointer-events: none;
+  text-shadow: var(--cinema-shadow);
+}
+
+.pane-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.t-plus {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--atmo-accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.phase-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.38rem, 2.05vw, 1.72rem);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: -0.02em;
+  color: #f8fafc;
+}
+
+.phase-narrative {
+  margin: 0;
+  font-size: 0.87rem;
+  line-height: 1.48;
+  color: rgba(248, 250, 252, 0.92);
+}
+
+/* 3 stacked vertical borderless telemetry bullets */
+.telemetry-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.38rem;
+}
+
+.telemetry-row {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.86rem;
+  line-height: 1.35;
+}
+
+.bullet-dot {
+  flex-shrink: 0;
+  color: var(--atmo-accent);
+  font-size: 0.9em;
+}
+
+.telemetry-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(226, 232, 240, 0.78);
+  min-width: 118px;
+}
+
+.telemetry-value {
+  font-family: var(--font-mono);
+  font-size: 0.92rem;
+  font-weight: 600;
+  color: #f8fafc;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Borderless Key Physics cause-and-effect progressive bullets */
+.physics-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.physics-kicker {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--atmo-accent);
+}
+
+.physics-bullets {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.48rem;
+}
+
+.physics-bullet {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  line-height: 1.42;
+  color: rgba(248, 250, 252, 0.92);
+  will-change: opacity, transform;
+  transition: opacity 260ms ease, transform 260ms ease;
+}
+
+.scroll-cue {
+  position: fixed;
+  bottom: 1.4rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  color: rgba(248, 250, 252, 0.88);
+  text-shadow: var(--cinema-shadow);
+  pointer-events: none;
+  transition: opacity 350ms ease, transform 350ms ease;
+}
+
+.scroll-cue.is-hidden {
+  opacity: 0;
+  transform: translate(-50%, 8px);
+}
+
+.scroll-cue-line {
+  width: 16px;
+  height: 1px;
+  background: var(--atmo-accent);
+}
+
+#scroll-runway {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  pointer-events: none;
+}
+
+.runway-chapter {
+  width: 100%;
+}
+
+/* Mobile adaptation: soft bottom edge feather + compact subtitle HUD */
+@media (max-width: 768px) {
+  .left-scrim {
+    background: linear-gradient(
+      180deg,
+      transparent 0%,
+      rgba(0, 0, 0, 0.18) 44%,
+      rgba(0, 0, 0, 0.68) 100%
+    );
+  }
+
+  #telemetry-pane {
+    left: 16px;
+    right: 16px;
+    top: auto;
+    bottom: 18px;
+    transform: none;
+    width: auto;
+    gap: 0.72rem;
+  }
+
+  .phase-narrative,
+  .physics-bullet {
+    font-size: 0.78rem;
+  }
+
+  .scroll-cue {
+    top: 1rem;
+    bottom: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .physics-bullet {
+    transition: none;
+  }
+}
