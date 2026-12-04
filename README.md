@@ -1,4 +1,4 @@
-# AT-HER — 2K Launch & Tower-Catch Scrollytelling Experience
+# AT-HER — Rocket Launch & Catch Scrollytelling Experience
 
 A cinema-grade, scroll-driven interactive mission sequence (**Pre-Launch → Ignition & Liftoff → Ascent → Stage Separation & Reentry → Booster Tower Catch**) powered by a custom `2560×1440` AI-upscaled frame pipeline and a zero-dependency TypeScript + Canvas 2D scrollytelling engine.
 
